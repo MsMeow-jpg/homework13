@@ -1,0 +1,81 @@
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  background-color: #f7f7f7;
+}
+
+
+.shape {
+  stroke-width: 5px;
+  transition: 
+    fill 0.4s ease,
+    stroke 0.4s ease,
+    transform 0.4s ease,
+    opacity 0.4s ease;
+  transform-origin: center;
+}
+
+/* Square */
+.square {
+  fill: #ffcccb;
+  stroke: #ff0000;
+}
+
+.square:hover {
+  transform: rotate(5deg) scale(1.05);
+}
+
+/* Rectangle */
+.rectangle {
+  fill: #cce5ff;
+  stroke: #004085;
+}
+
+.rectangle:hover {
+  opacity: 0.8;
+  transform: translateY(-5px);
+}
+
+/* Circle — main animation */
+.circle {
+  fill: #d4edda;
+  stroke: #155724;
+  animation: pulseColor 3s infinite alternate;
+}
+
+/* Ellipse */
+.ellipse {
+  fill: #fff3cd;
+  stroke: #856404;
+  stroke-dasharray: 8;
+}
+
+.ellipse:hover {
+  stroke-dasharray: 2;
+  transform: scale(1.08);
+}
+
+/*  Circle animation */
+@keyframes pulseColor {
+  0% {
+    fill: #d4edda;
+    stroke: #155724;
+    transform: scale(1);
+  }
+  50% {
+    fill: #c3e6cb;
+    stroke: #28a745;
+    transform: scale(1.05);
+  }
+  100% {
+    fill: #ffeeba;
+    stroke: #856404;
+    transform: scale(1);
+  }
+}
